@@ -1,7 +1,5 @@
 ## Configuración del ESP8266 pHAT
 
-
-
 ###  Descarga del software 
 > curl https://get.pimoroni.com/iotphat | bash
 
