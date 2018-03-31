@@ -1,6 +1,3 @@
-# RaspberryPi Zero con pHAT IoT ESP8266
-
-
 ## Configuración del ESP8266 pHAT
 
 ### Introducción
