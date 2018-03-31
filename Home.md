@@ -1,15 +1,17 @@
-# Configuración del ESP8266 pHAT de Pimoroni en RaspberryPi Zero
+# RaspberryPi Zero con pHAT IoT ESP8266
+
+## Configuración del ESP8266 pHAT de Pimoroni en RaspberryPi Zero
 
 ***
-## Introducción
+### Introducción
 ESP8266 pHAT no tiene una librería de python para usarlo, es necesario usar un emulador de terminal como Minicom.
 Cuando descargas el software hay que para los mensajes de la consola, para esto deberemos editar, aunque no hará falta puesto que lo hace el software de instalación, pero aún así verificar los siguientes parámetros en el fichero **/boot/cmdline.txt**
 > dwc_otg.lpm_enable=0 console=tty1 root=/dev/... rootfstype=**TipoFS** elevator=deadline fsck.repair=yes rootwait quiet splash plymouth.ignore-serial-consoles
 
-##  Descarga del software 
+###  Descarga del software 
 > curl https://get.pimoroni.com/iotphat | bash
 
-## Configuración ESP IoT pHAT
+### Configuración ESP IoT pHAT
 Se instala el paquete minicom si no está instalado. El ESP IoT viene preinstalado con el firmware AT básico para usarse, sin necesidad de instalar herramientas adiccionales, aunque más adelante se indicará cómo hacerlo.
 **Nota: cada comando que se ejecuta debe tener la secuencia de Enter y Control J. CR + LF **
 
@@ -90,9 +92,21 @@ Para comprobar la E/S del ESP8266 los comando usados serán, esos comando comien
 * AT+CIOWRITE=pin,0 - Write value 0 (LOW) to specified Digital pin 
 * AT+CIOWRITE=pin,1 - Write value 1 (HIGH) to specified Digital pin
 
+## Configuración pHAT
+Hay que poner el modo monitor el ESP8266 para que snifemos algo, para ello debemos actualizar el firmware del bichito. Descargamos el software de:
+[https://github.com/larsjuhljensen/phatsniffer]( )
+En el directorio esp8266 que si lo ejecutamos cargamos el firmware.
+De pHAT hay muy poca documentación, así que he ido recopilando y poniendo la info que encuentro para que quede todo muy clarito :)
+Una cosa muy importante es que a la hora de actualizar el firmware he perdido la comunicación serie con el ESP8266. 
+Un articulo encontrado por el mundo mundial decía que el ping de reincio del ESP8266 estaba conectado al GPIO 17 en la Raspberry y el GPIO #0 del ESP8266 era el GPIO 27 de la Raspebery. Esto permite poner en modo programación al ESP8266. Con la última versión de Raspbian, Jessie, tenemos un módulo en python, **gpiozero** que podemos usar para comunicarnos con el ESP.
 
-## Referencias
-https://learn.pimoroni.com/tutorial/hal13/getting-started-with-iot-phat
-https://forums.pimoroni.com/t/wifi-sniffing-with-pi-zero-w-and-esp8266-phat/4476
-http://paulbyford.blogspot.co.uk/2016/03/updating-firmware-on-pimoroni-esp8266.html
+
+
+### Referencias
+
+[https://learn.pimoroni.com/tutorial/hal13/getting-started-with-iot-phat](Pimooni Tutorial)
+[https://forums.pimoroni.com/t/wifi-sniffing-with-pi-zero-w-and-esp8266-phat/4476](WiFi Sniffing)
+[https://github.com/larsjuhljensen/phatsniffer](pHAT Sniffer)
+[http://paulbyford.blogspot.co.uk/2016/03/updating-firmware-on-pimoroni-esp8266.html](Updating the firmware on the Pimoroni ESP8266 pHAT)
+[https://bl.ocks.org/mbostock/7607535](Zoomable Circle Packing)
 http://esp8266.com/
