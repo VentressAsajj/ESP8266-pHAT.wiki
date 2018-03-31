@@ -1,5 +1,3 @@
-# Referencias
-
 * Pimoroni Tutorial: https://learn.pimoroni.com/tutorial/hal13/getting-started-with-iot-phat
 * WiFi Sniffing: https://forums.pimoroni.com/t/wifi-sniffing-with-pi-zero-w-and-esp8266-phat/4476
 * pHATsniffer: https://github.com/larsjuhljensen/phatsniffer
