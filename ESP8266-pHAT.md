@@ -1,7 +1,5 @@
 # RaspberryPi Zero con pHAT IoT ESP8266
-## Dispositivos usados
-* pHAT Pimoroni https://shop.pimoroni.com/products/esp8266-phat
-* RaspberryPi Zero 
+
 
 ## Configuración del ESP8266 pHAT
 
