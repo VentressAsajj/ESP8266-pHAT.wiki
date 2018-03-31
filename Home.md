@@ -95,21 +95,29 @@ Para comprobar la E/S del ESP8266 los comando usados serán, esos comando comien
 * AT+CIOWRITE=pin,1 - Write value 1 (HIGH) to specified Digital pin
 
 ## Configuración pHAT
-Hay que poner el modo monitor el ESP8266 para que snifemos algo, para ello debemos actualizar el firmware del bichito. Descargamos el software de:
-[https://github.com/larsjuhljensen/phatsniffer]( )
+Hay que poner el modo monitor el ESP8266 para snifar, para ello debemos actualizar el firmware del bichito. 
+
+Descargamos el software de:
+              https://github.com/larsjuhljensen/phatsniffer
+
 En el directorio esp8266 que si lo ejecutamos cargamos el firmware.
+**cd esp8266/**
+**./install.sh**
+
 De pHAT hay muy poca documentación, así que he ido recopilando y poniendo la info que encuentro para que quede todo muy clarito :)
-Una cosa muy importante es que a la hora de actualizar el firmware he perdido la comunicación serie con el ESP8266. 
+
+Una cosa muy importante es que a la hora de actualizar el firmware he perdido la comunicación serie con el ESP8266.
+
 Un articulo encontrado por el mundo mundial decía que el ping de reincio del ESP8266 estaba conectado al GPIO 17 en la Raspberry y el GPIO #0 del ESP8266 era el GPIO 27 de la Raspebery. Esto permite poner en modo programación al ESP8266. Con la última versión de Raspbian, Jessie, tenemos un módulo en python, **gpiozero** que podemos usar para comunicarnos con el ESP.
 
 
 
 ### Referencias
 
-[https://learn.pimoroni.com/tutorial/hal13/getting-started-with-iot-phat](Pimooni Tutorial)
-[https://forums.pimoroni.com/t/wifi-sniffing-with-pi-zero-w-and-esp8266-phat/4476](WiFi Sniffing)
-[https://github.com/larsjuhljensen/phatsniffer](pHAT Sniffer)
-[http://paulbyford.blogspot.co.uk/2016/03/updating-firmware-on-pimoroni-esp8266.html](Updating the firmware on the Pimoroni ESP8266 pHAT)
-[https://bl.ocks.org/mbostock/7607535](Zoomable Circle Packing)
-[https://pinout.xyz/pinout/esp_iot_phat](ESP IoT pHAT at Raspberry Pi GPIO Pinout)
-http://esp8266.com/
+* Pimoroni Tutorial: https://learn.pimoroni.com/tutorial/hal13/getting-started-with-iot-phat
+* WiFi Sniffing: https://forums.pimoroni.com/t/wifi-sniffing-with-pi-zero-w-and-esp8266-phat/4476
+* pHATsniffer: https://github.com/larsjuhljensen/phatsniffer
+* Updating the firmware on the Pimoroni ESP8266 pHAT: http://paulbyford.blogspot.co.uk/2016/03/updating-firmware-on-pimoroni-esp8266.html]
+* Zoomable Circle Packing: https://bl.ocks.org/mbostock/7607535
+* ESP IoT pHAT at Raspberry Pi GPIO Pinout: https://pinout.xyz/pinout/esp_iot_phat
+* http://esp8266.com/
