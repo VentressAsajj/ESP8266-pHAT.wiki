@@ -1,6 +1,9 @@
 # RaspberryPi Zero con pHAT IoT ESP8266
+## Dispositivos usados
+* [https://shop.pimoroni.com/products/esp8266-phat](pHAT de Pimoroni).
+* RaspberryPi Zero 
 
-## Configuración del ESP8266 pHAT de Pimoroni en RaspberryPi Zero
+## Configuración del ESP8266 pHAT
 
 ***
 ### Introducción
@@ -109,4 +112,5 @@ Un articulo encontrado por el mundo mundial decía que el ping de reincio del ES
 [https://github.com/larsjuhljensen/phatsniffer](pHAT Sniffer)
 [http://paulbyford.blogspot.co.uk/2016/03/updating-firmware-on-pimoroni-esp8266.html](Updating the firmware on the Pimoroni ESP8266 pHAT)
 [https://bl.ocks.org/mbostock/7607535](Zoomable Circle Packing)
+[https://pinout.xyz/pinout/esp_iot_phat](ESP IoT pHAT at Raspberry Pi GPIO Pinout)
 http://esp8266.com/
